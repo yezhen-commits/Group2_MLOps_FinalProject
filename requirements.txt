@@ -1,0 +1,26 @@
+# data and modelling
+pandas
+numpy
+scikit-learn
+imbalanced-learn
+lightgbm
+
+# validation, tracking, data versioning
+pandera
+mlflow
+dvc[s3]
+boto3
+
+# Neon connection
+psycopg[binary]
+python-dotenv
+
+# EDA
+matplotlib
+seaborn
+jupyter
+
+# later tasks
+prefect
+evidently
+pytest

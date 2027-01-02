@@ -1,0 +1,6 @@
+[core]
+    remote = storage
+['remote "storage"']
+    url = s3://fraud-mlops/dvc
+    endpointurl = https://br-late-wind-brnmbg9f.storage.c-6.ap-southeast-1.aws.neon.tech
+    region = ap-southeast-1
